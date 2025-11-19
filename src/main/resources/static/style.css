@@ -1,0 +1,13 @@
+.formulario{
+    border: 2px solid #b4d6df;
+    padding: 20px;
+    margin: 0 auto;
+    width: 500px;
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+}
+
+body{
+    background-color: #F5F5DC;
+}

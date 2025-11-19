@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Metodo POST - Spring Boot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Calculadora</h1>
+
+<form id="calculadoraForm" class="formulario">
+    <label for="numero1">Primer número:</label>
+    <input type="number" id="numero1" name="numero1" class="dato" required>
+    <label for="numero2">Segundo número:</label>
+    <input type="number" id="numero2" name="numero2" class="dato" required>
+
+    <button type="submit" class="operacion-btn" data-operacion="suma">+</button>
+    <button type="submit" class="operacion-btn" data-operacion="resta">-</button>
+    <button type="submit" class="operacion-btn" data-operacion="multiplicacion">*</button>
+    <button type="submit" class="operacion-btn" data-operacion="division">/</button>
+
+</form>
+
+<h3>Respuesta del servidor:</h3>
+<p id="respuesta"></p>
+<script src="app.js"></script>
+
+</body>
+</html>
